@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DanaRumah — Anggaran Rumah Tangga</title>
+<meta name="description" content="DanaRumah: anggaran rumah tangga Keluarga Santoso — dashboard, transaksi, anggaran per kategori, tabungan, dan laporan. Semua data tersimpan di perangkat Anda.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <div class="brand">
+      <span class="logo">Dana<b>Rumah</b></span>
+      <span class="tag">Anggaran rumah tangga Keluarga Santoso · Jakarta</span>
+    </div>
+    <nav>
+      <a href="#/">Dashboard</a>
+      <a href="#/transaksi">Transaksi</a>
+      <a href="#/anggaran">Anggaran</a>
+      <a href="#/tabungan">Tabungan</a>
+      <a href="#/laporan">Laporan</a>
+    </nav>
+  </div>
+</header>
+<main class="wrap" id="view"></main>
+<footer>
+  <div class="wrap">
+    <span>DanaRumah — data contoh keluarga disimpan di perangkat Anda (localStorage), tidak dikirim ke mana pun.</span>
+    <button type="button" data-action="reset-data">Kembalikan data contoh</button>
+  </div>
+</footer>
+<script src="data.js"></script>
+<script src="charts.js"></script>
+<script src="views.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
